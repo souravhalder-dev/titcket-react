@@ -1,0 +1,51 @@
+import React from "react";
+import calimg from "../../assets/ri_calendar-line.png";
+const Card = ({ Alldata }) => {
+  console.log(Alldata);
+  return (
+    <div>
+      <div className="card p-4 bg-white shadow-md rounded-xl h-auto">
+        {/* Header */}
+        <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2">
+          <h5 className="font-semibold">{Alldata.title}</h5>
+          <button
+            className={`font-semibold flex justify-center items-center gap-1 rounded-2xl px-3 py-1  text-sm ${
+              Alldata.status === "Open" ? " bg-[#b9f8cf]" : "bg-[#feb90c64]"
+            }`}
+          >
+            <span
+              className={`w-3.5 h-3.5 rounded-full  ${
+                Alldata.status === "Open" ? " bg-green-500" : "bg-[#febb0c]"
+              } `}
+            ></span>
+            {Alldata.status}
+          </button>
+        </div>
+
+        {/* Description */}
+        <p className="text-gray-400 mt-2 text-sm">{Alldata.description}</p>
+
+        {/* Footer */}
+        <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2 mt-3">
+          <div className="flex space-x-2">
+            <p className="text-gray-400">#{Alldata.id}</p>
+            <h3
+              className={`${
+                Alldata.priority === "High" ? "text-red-500" : "text-[#febb0c]"
+              }`}
+            >
+              {Alldata.priority}
+            </h3>
+          </div>
+          <div className="flex flex-wrap justify-start sm:justify-center items-center gap-1 text-sm">
+            <h5 className="text-gray-400">{Alldata.customer}</h5>
+            <img className="w-4 h-4" src={calimg} alt="" />
+            <p>{Alldata.createdAt}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Card;

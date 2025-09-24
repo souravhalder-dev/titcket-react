@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issue",
+    "description": "Customer is experiencing repeated login failures even though the credentials are correct, causing frustration and preventing access to their account.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-20"
+  },
+  {
+    "id": 2,
+    "title": "Payment Failure",
+    "description": "Payment could not be processed successfully during checkout, leading to an incomplete order and customer dissatisfaction with the system reliability.",
+    "customer": "Bob Smith",
+    "priority": "Medium",
+    "status": "Pending",
+    "createdAt": "2025-09-21"
+  },
+  {
+    "id": 3,
+    "title": "Page Load Error",
+    "description": "Homepage loads extremely slowly or does not appear properly on multiple mobile devices, making navigation difficult and discouraging user engagement.",
+    "customer": "Charlie Brown",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-21"
+  },
+  {
+    "id": 4,
+    "title": "Account Suspension",
+    "description": "Customer account was suspended without prior warning or notification, and the user is unable to understand the reason or restore access immediately.",
+    "customer": "Diana Prince",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": 5,
+    "title": "Refund Request",
+    "description": "Customer is requesting a refund due to receiving a defective product that did not meet quality standards and was not usable as intended.",
+    "customer": "Ethan Hunt",
+    "priority": "Medium",
+    "status": "Closed",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": 6,
+    "title": "Bug in Checkout",
+    "description": "Checkout button does not respond properly when clicked in Chrome browser, making it impossible to complete purchases and confirm new orders.",
+    "customer": "Fiona Gallagher",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-22"
+  },
+  {
+    "id": 7,
+    "title": "Email Notifications",
+    "description": "System is failing to send automatic registration and confirmation emails, causing confusion for customers who expect instant notification updates.",
+    "customer": "George Michael",
+    "priority": "Low",
+    "status": "Pending",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": 8,
+    "title": "Profile Update Error",
+    "description": "User is unable to update their profile picture or personal details, with repeated errors preventing account customization and basic information changes.",
+    "customer": "Hannah Montana",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": 9,
+    "title": "Slow Loading Dashboard",
+    "description": "Customer dashboard takes significantly longer than expected to load, slowing down workflow and making it harder to access essential data quickly.",
+    "customer": "Ian Somerhalder",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-23"
+  },
+  {
+    "id": 10,
+    "title": "Forgot Password Issue",
+    "description": "Password reset link is not functioning correctly, preventing users from regaining access to their accounts when they forget login credentials.",
+    "customer": "Jessica Jones",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": 11,
+    "title": "Subscription Cancellation",
+    "description": "Customer cannot cancel their active subscription plan due to recurring technical issues, leading to billing concerns and negative user experience.",
+    "customer": "Kevin Hart",
+    "priority": "Medium",
+    "status": "Pending",
+    "createdAt": "2025-09-24"
+  },
+  {
+    "id": 12,
+    "title": "App Crash on Launch",
+    "description": "Mobile application consistently crashes immediately upon opening, making it impossible for customers to use the service or perform basic tasks.",
+    "customer": "Laura Palmer",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-24"
+  }
+]
