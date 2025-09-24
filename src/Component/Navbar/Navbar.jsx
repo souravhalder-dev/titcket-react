@@ -78,7 +78,7 @@ const Navbar = () => {
           <div className="ml-2">
             <a
               className="btn space-x-2 w-[145px] font-semibold bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]
-        h-[43px] text-white"
+        h-[43px] text-white rounded-4"
             >
               <span>+</span> New Ticket
             </a>
