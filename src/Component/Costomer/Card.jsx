@@ -4,7 +4,7 @@ import { toast } from "react-toastify";
 const Card = ({ Alldata, SetSelect, Selecte, SetCount, Count }) => {
   //   console.log(Selecte);
   const CllickHandal = () => {
-    toast("its done");
+    toast.success("In-Progress !");
     SetSelect([...Selecte, Alldata]);
     const totalCount = Count + 1;
     SetCount(totalCount);
