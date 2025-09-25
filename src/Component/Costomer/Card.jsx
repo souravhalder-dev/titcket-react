@@ -1,10 +1,20 @@
 import React from "react";
 import calimg from "../../assets/ri_calendar-line.png";
-const Card = ({ Alldata }) => {
-  console.log(Alldata);
+import { toast } from "react-toastify";
+const Card = ({ Alldata, SetSelect, Selecte, SetCount, Count }) => {
+  //   console.log(Selecte);
+  const CllickHandal = () => {
+    toast("its done");
+    SetSelect([...Selecte, Alldata]);
+    const totalCount = Count + 1;
+    SetCount(totalCount);
+  };
   return (
     <div>
-      <div className="card p-4 bg-white shadow-md rounded-xl h-auto">
+      <div
+        onClick={() => CllickHandal()}
+        className="card p-4 bg-white shadow-md rounded-xl h-auto"
+      >
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2">
           <h5 className="font-semibold">{Alldata.title}</h5>
