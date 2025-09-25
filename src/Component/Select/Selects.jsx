@@ -12,28 +12,33 @@ const Selects = ({
   setResolved,
   Resolve,
 }) => {
-  //   console.log(Selecte);
   return (
     <div>
-      <p>Select a ticket to add to Task Status</p>
-      <div>
-        {Selecte.map((item) => (
-          <Selected
-            key={item.customer}
-            itemSeleCted={item}
-            ResolveCount={ResolveCount}
-            setResolve={setResolve}
-            Count={Count}
-            SetCount={SetCount}
-            handalbtn={handalbtn}
-            setResolved={setResolved}
-            Resolve={Resolve}
-          ></Selected>
-        ))}
-      </div>
+      {Selecte.length === 0 && <p>Select a ticket to add to Task Status</p>}
+
+      {/* Unresolved (selected) cards */}
+      {Selecte.length > 0 && (
+        <div>
+          {Selecte.map((item) => (
+            <Selected
+              key={item.id}
+              itemSeleCted={item}
+              ResolveCount={ResolveCount}
+              setResolve={setResolve}
+              Count={Count}
+              SetCount={SetCount}
+              handalbtn={handalbtn}
+              setResolved={setResolved}
+              Resolve={Resolve}
+            />
+          ))}
+        </div>
+      )}
+
+      {/* Resolved cards always shown below */}
       <div>
         <h1>Resolved Task</h1>
-        <p>No resolved tasks yet.</p>
+        <Resolved Resolve={Resolve} />
       </div>
     </div>
   );

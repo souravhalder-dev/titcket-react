@@ -1,7 +1,7 @@
 import React from "react";
 
 import Card from "./Card";
-import { use } from "react";
+
 import Selects from "../Select/Selects";
 const Costomer = ({
   Coustomerdat,
@@ -15,7 +15,7 @@ const Costomer = ({
   setResolved,
   Resolve,
 }) => {
-  const Datas = use(Coustomerdat);
+  const Datas = Coustomerdat;
   //   console.log(Datas);
   return (
     <div>
