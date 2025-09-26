@@ -1,16 +1,15 @@
-# React + Vite
+1. What is JSX, and why is it used?
+JSX is a syntax extension for JavaScript that lets you write HTML-like code inside React. It makes UI code easier to read and write.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+2. What is the difference between State and Props?
+State: Internal, managed within a component, can change over time.
+Props: External, passed from parent to child, read-only.
 
-Currently, two official plugins are available:
+3. What is the useState hook, and how does it work?
+useState is a React hook that lets you add state to functional components. It returns a state variable and a function to update it.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+4. How can you share state between components in React?
+By lifting state up to a common parent and passing it down via props, or using context for global state.
 
-## React Compiler
-
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+5. How is event handling done in React?
+Events are handled using camelCase (e.g., onClick) and by passing functions as event handlers.
