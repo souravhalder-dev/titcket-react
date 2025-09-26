@@ -5,8 +5,8 @@ import Linkden from "../../assets/fi_145807.png";
 import X from "../../assets/fi_5969020.png";
 const Foot = () => {
   return (
-    <div className="bg-black">
-      <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+    <div className="bg-black max-w-[1600px] h-full mx-auto">
+      <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 ">
         <nav>
           <h1>CS — Ticket System</h1>
           <p className="w-[350px]">

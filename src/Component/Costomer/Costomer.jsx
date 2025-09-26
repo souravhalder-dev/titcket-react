@@ -14,12 +14,13 @@ const Costomer = ({
   handalbtn,
   setResolved,
   Resolve,
+  changeStastus,
 }) => {
   const Datas = Coustomerdat;
   //   console.log(Datas);
   return (
     <div>
-      <div className="pt-[80px] max-w-[1600px] h-full mx-auto p-4 bg-gray-100">
+      <div className=" p-4 max-w-[1600px] h-full mx-auto  bg-gray-100">
         <div className=" flex flex-col md:flex-row gap-5 ">
           <div className=" rounded-md h-full flex-1">
             <h1 className="mb-4 font-semibold text-xl">Customer Tickets</h1>
@@ -32,6 +33,7 @@ const Costomer = ({
                   SetCount={SetCount}
                   SetSelect={SetSelect}
                   Alldata={Data}
+                  changeStastus={changeStastus}
                 ></Card>
               ))}
             </div>

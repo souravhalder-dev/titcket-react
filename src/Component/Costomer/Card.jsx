@@ -1,9 +1,17 @@
 import React from "react";
 import calimg from "../../assets/ri_calendar-line.png";
 import { toast } from "react-toastify";
-const Card = ({ Alldata, SetSelect, Selecte, SetCount, Count }) => {
+const Card = ({
+  Alldata,
+  SetSelect,
+  Selecte,
+  SetCount,
+  Count,
+  changeStastus,
+}) => {
   //   console.log(Selecte);
-  const CllickHandal = () => {
+  const CllickHandal = (id) => {
+    changeStastus(id);
     // Prevent duplicate cards in Task Status
     if (Selecte.some((t) => t.id === Alldata.id)) {
       // Optionally show a warning or do nothing
@@ -17,8 +25,8 @@ const Card = ({ Alldata, SetSelect, Selecte, SetCount, Count }) => {
   return (
     <div>
       <div
-        onClick={() => CllickHandal()}
-        className="card p-4 bg-white shadow-md rounded-xl h-auto"
+        onClick={() => CllickHandal(Alldata.id)}
+        className="card p-4 bg-white shadow-md rounded-xl h-auto hover:cursor-pointer hover:scale-105 transition-all active:scle-100"
       >
         {/* Header */}
         <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-2">

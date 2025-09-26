@@ -4,7 +4,7 @@ import bgimg from "../../assets/vector1.png";
 const Counter = ({ Count, ResolveCount }) => {
   return (
     <div>
-      <div className="flex flex-col md:flex-row max-w-[1600px] mx-auto p-4 gap-5 bg-gray-100">
+      <div className="flex flex-col md:flex-row max-w-[1600px] p-4 mx-auto gap-5 bg-gray-100">
         <div
           //   style={{ backgroundImage: `url(${bgimg}),`, backgroundSize: "cover" }}
           className={` relative text-white text-2xl w-full h-[250px] rounded-md bg-gradient-to-br from-[#632ee3] to-[#9f62f2]  flex-col flex justify-center items-center`}

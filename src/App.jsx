@@ -46,30 +46,40 @@ function App() {
     return toast.success("Completed !");
   };
 
+  function changeStastus(id) {
+    const currenrData = Coustomerdat.map((cus) =>
+      cus.id === id ? { ...cus, status: "in-progress" } : cus
+    );
+    setCoustomerdat(currenrData);
+  }
+
   return (
     <>
-      <Navbar />
-      <Counter Count={Count} ResolveCount={ResolveCount} />
-      <Suspense
-        fallback={
-          <span className="loading loading-spinner text-error flex justify-self-center mt-10"></span>
-        }
-      >
-        <Costomer
-          Count={Count}
-          SetCount={SetCount}
-          Selecte={Selecte}
-          SetSelect={SetSelect}
-          Coustomerdat={Coustomerdat}
-          ResolveCount={ResolveCount}
-          setResolve={setResolve}
-          handalbtn={handalbtn}
-          setResolved={setResolved}
-          Resolve={Resolve}
-        />
-      </Suspense>
-      <ToastContainer />
-      <Foot></Foot>
+      <div className="bg-gray-100">
+        <Navbar />
+        <Counter Count={Count} ResolveCount={ResolveCount} />
+        <Suspense
+          fallback={
+            <span className="loading loading-spinner text-error flex justify-self-center mt-10"></span>
+          }
+        >
+          <Costomer
+            Count={Count}
+            SetCount={SetCount}
+            Selecte={Selecte}
+            SetSelect={SetSelect}
+            Coustomerdat={Coustomerdat}
+            ResolveCount={ResolveCount}
+            setResolve={setResolve}
+            handalbtn={handalbtn}
+            setResolved={setResolved}
+            Resolve={Resolve}
+            changeStastus={changeStastus}
+          />
+        </Suspense>
+        <ToastContainer />
+        <Foot></Foot>
+      </div>
     </>
   );
 }

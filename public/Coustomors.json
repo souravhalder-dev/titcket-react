@@ -14,7 +14,7 @@
     "description": "Payment could not be processed successfully during checkout, leading to an incomplete order and customer dissatisfaction with the system reliability.",
     "customer": "Bob Smith",
     "priority": "Medium",
-    "status": "Pending",
+    "status": "Open",
     "createdAt": "2025-09-21"
   },
   {
@@ -23,7 +23,7 @@
     "description": "Homepage loads extremely slowly or does not appear properly on multiple mobile devices, making navigation difficult and discouraging user engagement.",
     "customer": "Charlie Brown",
     "priority": "High",
-    "status": "In Progress",
+    "status": "Open",
     "createdAt": "2025-09-21"
   },
   {
@@ -41,7 +41,7 @@
     "description": "Customer is requesting a refund due to receiving a defective product that did not meet quality standards and was not usable as intended.",
     "customer": "Ethan Hunt",
     "priority": "Medium",
-    "status": "Closed",
+    "status": "Open",
     "createdAt": "2025-09-22"
   },
   {
@@ -50,7 +50,7 @@
     "description": "Checkout button does not respond properly when clicked in Chrome browser, making it impossible to complete purchases and confirm new orders.",
     "customer": "Fiona Gallagher",
     "priority": "High",
-    "status": "In Progress",
+    "status": "Open",
     "createdAt": "2025-09-22"
   },
   {
@@ -59,7 +59,7 @@
     "description": "System is failing to send automatic registration and confirmation emails, causing confusion for customers who expect instant notification updates.",
     "customer": "George Michael",
     "priority": "Low",
-    "status": "Pending",
+    "status": "Open",
     "createdAt": "2025-09-23"
   },
   {
@@ -77,7 +77,7 @@
     "description": "Customer dashboard takes significantly longer than expected to load, slowing down workflow and making it harder to access essential data quickly.",
     "customer": "Ian Somerhalder",
     "priority": "Medium",
-    "status": "In Progress",
+    "status": "Open",
     "createdAt": "2025-09-23"
   },
   {
@@ -95,7 +95,7 @@
     "description": "Customer cannot cancel their active subscription plan due to recurring technical issues, leading to billing concerns and negative user experience.",
     "customer": "Kevin Hart",
     "priority": "Medium",
-    "status": "Pending",
+    "status": "Open",
     "createdAt": "2025-09-24"
   },
   {
