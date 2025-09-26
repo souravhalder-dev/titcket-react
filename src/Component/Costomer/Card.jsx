@@ -4,6 +4,11 @@ import { toast } from "react-toastify";
 const Card = ({ Alldata, SetSelect, Selecte, SetCount, Count }) => {
   //   console.log(Selecte);
   const CllickHandal = () => {
+    // Prevent duplicate cards in Task Status
+    if (Selecte.some((t) => t.id === Alldata.id)) {
+      // Optionally show a warning or do nothing
+      return;
+    }
     toast.success("In-Progress !");
     SetSelect([...Selecte, Alldata]);
     const totalCount = Count + 1;

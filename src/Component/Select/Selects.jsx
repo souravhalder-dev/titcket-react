@@ -14,7 +14,9 @@ const Selects = ({
 }) => {
   return (
     <div>
-      {Selecte.length === 0 && <p>Select a ticket to add to Task Status</p>}
+      {Selecte.length === 0 && (
+        <p className="text-gray-400">Select a ticket to add to Task Status</p>
+      )}
 
       {/* Unresolved (selected) cards */}
       {Selecte.length > 0 && (
@@ -36,8 +38,8 @@ const Selects = ({
       )}
 
       {/* Resolved cards always shown below */}
-      <div>
-        <h1>Resolved Task</h1>
+      <div className="mt-5">
+        <h1 className="font-semibold text-xl mb-2">Resolved Task</h1>
         <Resolved Resolve={Resolve} />
       </div>
     </div>

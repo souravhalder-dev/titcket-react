@@ -38,7 +38,7 @@ const Costomer = ({
           </div>
 
           <div className="w-[358px] h-full  md:p-4">
-            <h1 className=" font-semibold text-xl">Task Status</h1>
+            <h1 className=" font-semibold text-xl mb-2">Task Status</h1>
 
             <Selects
               Selecte={Selecte}
